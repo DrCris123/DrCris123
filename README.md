@@ -44,9 +44,6 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DrCris123&bg_color=0d1117&color=e2e8f0&line=ef4444&point=22c55e&area=true&area_color=991b1b&hide_border=false&custom_title=Aktywno%C5%9B%C4%87%20w%20kodzie" width="95%" alt="Activity Graph" />
-</div>
 
 ---
 
